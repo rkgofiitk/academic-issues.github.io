@@ -21,9 +21,10 @@ In this article, existential uncertainty refers to insecurity that individuals f
 ### Job Loss Forecasts and Their Limitations
 
 Predictions about anticipated AI-induced job losses widely mismatch. Some studies focus on workforce displacement, while others emphasize the transformation of occupations:
-Goldman Sachs (2023) estimates that AI could affect the equivalent of about 300 million full-time jobs globally.
-McKinsey Global Institute estimates that generative AI could automate substantial portions of many occupations and accelerate workforce transitions.
-World Economic Forum (Future of Jobs reports) projects significant job displacement but also substantial creation of new jobs.
+- [Goldman Sachs (2023) estimates](https://www.goldmansachs.com/insights/articles/generative-ai-could-raise-global-gdp-by-7-percent) that AI could affect the equivalent of about 300 million full-time jobs globally.
+- [McKinsey Global Institute estimates](https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/the-economic-potential-of-generative-ai-the-next-productivity-frontier) that generative AI could automate substantial portions of many occupations and accelerate workforce transitions.
+- [World Economic Forum (Future of Jobs reports) projects](https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2027.pdf) significant job displacement but also substantial creation of new jobs.
+  
 The National Institution for Transforming India (NITI Aayog) has warned that up to 2 million jobs could be lost due to AI, with projections rising to about 6 million by 2031 if reskilling is not implemented. Bank of Baroda estimates the long-term displacement may increase to 20–25 million by 2030.
 
 The forecasts are not directly comparable because they do not measure the same aspects of technological disruptions, including occupational changes, automation potential, transitional frictions faced by individuals, and employment displacement.
