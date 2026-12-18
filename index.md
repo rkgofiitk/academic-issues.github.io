@@ -10,7 +10,7 @@ Information flow is a major contributor to mass-based upheavals in the governanc
 is crucial for any system of governance. From time to time, the government comes up with an intervention to correct the educators and 
 support those in power. Therefore, it is essential to analyze the implications of specific policies from a neutral viewpoint.
 
-- [AI-Induced Task Disruption and Existential Uncertainty](Topics/AI-induced_Disruption.md)
+- [AI-Induced Task Disruption and Existential Uncertainty](Topics/AI_Induced_Disruption.md)
 - [AI-Aware Auditable Learning Model for Computing Education](Topics/AI_Auditable_Learning.md)
 - [Reframing AI Safty Challenges](Topics/AI_Domestication.md)
 - [AI, Techlash, and the Rise of Soft Nuclear Power](Topics/AI_Soft_Nuclear.md)
