@@ -53,7 +53,7 @@ The cost of AI adaptation for a human worker increases as follows:
 
 Employees who have held stable roles for years face significant difficulty retooling their expertise even after upskilling. They risk placement uncertainty if companies reorganize during their absence.
 
-The macro-level forecasts do not offer reassurance to individuals about immediate career uncertainty. In an AI-assisted workplace, a worker's realized productivity becomes a function of five interacting factors:
+The macro-level forecasts do not offer reassurance to individuals about immediate career uncertainty. In an AI-assisted workplace, a worker's realized productivity becomes a function of [five interacting factors](https://larridin.com/strategic-ai-productivity-measurement-framework):
 - Intrinsic human capability.
 - Adaptability to AI-assisted workflows.
 - Capability and reliability of the AI model.
