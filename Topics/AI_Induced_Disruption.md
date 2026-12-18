@@ -25,31 +25,32 @@ Predictions about anticipated AI-induced job losses widely mismatch. Some studie
 - [McKinsey Global Institute estimates](https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/the-economic-potential-of-generative-ai-the-next-productivity-frontier) that generative AI could automate substantial portions of many occupations and accelerate workforce transitions.
 - [World Economic Forum (Future of Jobs reports) projects](https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2027.pdf) significant job displacement but also substantial creation of new jobs.
   
-The National Institution for Transforming India (NITI Aayog) has warned that up to 2 million jobs could be lost due to AI, with projections rising to about 6 million by 2031 if reskilling is not implemented. Bank of Baroda estimates the long-term displacement may increase to 20–25 million by 2030.
+The [National Institution for Transforming India (NITI Aayog) has warned that up to 2 million jobs could be lost due to AI](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2177440), with projections rising to about 6 million by 2031 if reskilling is not implemented. Bank of Baroda estimates the long-term displacement may increase to 20–25 million by 2030.
 
 The forecasts are not directly comparable because they do not measure the same aspects of technological disruptions, including occupational changes, automation potential, transitional frictions faced by individuals, and employment displacement.
 
-AI-assisted workflows already support data entry, spreadsheet-oriented tasks, email management, documentation, customer support, and multimedia editing. While these AI-supported activities have significantly increased efficiency, they have not necessarily resulted in an equivalent reduction in the workforce. Rather, efficiency gains may generate complementary employment opportunities which may vary across industries.
+AI-assisted workflows already [support data entry, spreadsheet-oriented tasks, email management, documentation, customer support, and multimedia editing](https://www.science.org/doi/10.1126/science.adj0998). While these AI-supported activities have significantly increased efficiency, they have not necessarily resulted in an equivalent reduction in the workforce. Rather, efficiency gains may generate complementary employment opportunities which may vary across industries.
 
-Current evidence does not establish that AI-induced automation has caused mass unemployment. These claims stem from assumptions about forecasts of widespread AI-driven automation, transitional frictions that individuals may face, and the creation of complementary employment opportunities. While they provide critical insights into the consequences of AI disruption for individuals, they fail to examine how AI alters the economic value of specialized skills and impacts individual career trajectories.
+Current evidence does not establish that [AI-induced automation has caused mass unemployment](https://digitaleconomy.stanford.edu/news/canariesaug26/). These claims stem from assumptions about forecasts of widespread AI-driven automation, transitional frictions that individuals may face, and the creation of complementary employment opportunities. While they provide critical insights into the consequences of AI disruption for individuals, they fail to examine how AI alters the economic value of specialized skills and impacts individual career trajectories.
 
 ### AI Disruption and the Economic Value of Expertise
 
 Traditionally, human capital in knowledge-intensive occupations is evaluated based on education, training, analytical skills, accumulated experience, and contributions to productivity. Such long-term investments generate high returns due to their relative scarcity and value in specialized jobs.
 
-AI alters the established evaluation norms for human capital by reducing the cognitive effort required to perform certain knowledge-intensive tasks. For instance, a software developer may employ AI coding assistants to generate program components. Data analysts may use AI tools to process historical data and reach conclusions quickly by reasoning from data patterns. Researchers may use AI tools to abstract literature surveys and extract relationships from large datasets. This has caused a depreciation in the value of accumulated knowledge.
+AI alters the [established evaluation norms for human capital by reducing the cognitive effort required to perform certain knowledge-intensive tasks](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4573321). For instance, a software developer may employ AI coding assistants to generate program components. Data analysts may use AI tools to process historical data and reach conclusions quickly by reasoning from data patterns. Researchers may use AI tools to abstract literature surveys and extract relationships from large datasets. This has caused a depreciation in the value of accumulated knowledge.
 
-Some observers believe prolonged reliance on AI for cognitive assistance may lead to cognitive deskilling. However, the argument is flawed; an experienced programmer can still produce reliable software independently. When the problem specification is ill-defined, objectives are ambiguous, and the environment is uncertain, the wealth of experience outscores the AI-assisted solution produced by individuals with moderate professional expertise or domain knowledge.
+Some observers believe [prolonged reliance on AI for cognitive assistance may lead to cognitive deskilling](https://www.thelancet.com/journals/langas/article/PIIS2468-1253(25)00133-5/fulltext). However, the argument is flawed; an experienced programmer can still produce reliable software independently. When the problem specification is ill-defined, objectives are ambiguous, and the environment is uncertain, the wealth of experience outscores the AI-assisted solution produced by individuals with moderate professional expertise or domain knowledge.
 
 Therefore, we require an evaluation process based on requirements for interpretation, verification, and responsible application. The depreciation of accumulated knowledge and experience is economic rather than cognitive.
 
 ### Human Adaptation Costs
 
 The cost of AI adaptation for a human worker increases as follows:
-Elevated baseline productivity: Employers expect higher output with AI adaptation.
-Shrinking entry-level pipeline: The hiring rate is slowing without mass layoffs, implying entry-level positions are shrinking.
-Continuous upskilling: Employees must continually update their AI skills to use them effectively.
-Uneven access and transition friction: Retraining resources are distributed unevenly, which prolongs transition timelines for many employees.
+- <strong>Elevated baseline productivity</strong>: Employers expect higher output with AI adaptation.
+- <strong>Shrinking entry-level pipeline</strong>: The hiring rate is slowing without mass layoffs, implying entry-level positions are shrinking.
+- <strong>Continuous upskilling</strong>: Employees must continually update their AI skills to use them effectively.
+- <strong>Uneven access and transition friction</strong>: Retraining resources are distributed unevenly, which prolongs transition timelines for many employees.
+
 Employees who have held stable roles for years face significant difficulty retooling their expertise even after upskilling. They risk placement uncertainty if companies reorganize during their absence.
 
 The macro-level forecasts do not offer reassurance to individuals about immediate career uncertainty. In an AI-assisted workplace, a worker's realized productivity becomes a function of five interacting factors:
