@@ -33,10 +33,10 @@ Modern search engines and Large Language Models (LLMs) accelerate historical fla
 ### Resisting the Algorithmic Anachronism
 
 Without temporal discipline, search engines distort ancient history by applying modern classifications to reinforce the narratives that appear to have the approval of modern identities. To eliminate historical flattening, search algorithm designs should consider the following:
-- Label timestamp:   Before applying a label, check its timestamp against an ancient text.
-- Translation of source:  Rely on an authentic translation of the source rather than modern texts that cherry-pick verses.
-- Identity categorization: Account for the fact that ancient people did not live within modern identity categories.
-- Use forward causality: Prevent semantic distortions using chronologically indexed state-transition models to capture historical state space.
+- <strong>Label timestamp</strong>:   Before applying a label, check its timestamp against an ancient text.
+- <strong>Translation of source</strong>:  Rely on an authentic translation of the source rather than modern texts that cherry-pick verses.
+- <strong>Identity categorization</strong>: Account for the fact that ancient people did not live within modern identity categories.
+- <strong>Use forward causality</strong>: Prevent semantic distortions using chronologically indexed state-transition models to capture historical state space.
   
 ### Modern Identity and Historical Interpretation
 
