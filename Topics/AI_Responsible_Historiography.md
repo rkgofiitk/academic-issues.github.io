@@ -22,7 +22,7 @@ Historical distortion happens, as contemporary classifications replace ancient m
 
 LLMs ingest billions of documents during training.  For instance, these documents may be a potpourri of a 2025 social media debate, a 1950s political pamphlet, an 1886 missionary translation, and a 1500 BCE hymn prepared in a single, non-chronological vector space. Since modern commentary vastly outnumbers digitized primary texts, modern tokens overwhelm ancient ones when the model calculates the statistical likelihood of words associated with "Sangam" or "Vedic". This produces retrospective semantic distortions, creating an artificial consensus that obscures the historical contradictions. 
 
-In a rigorous historical model, semantic evolution behaves as a Markovian state-transition process, in which the conceptual state of a society at time $t$ builds directly up on its preceding historical state at $t-1$.
+In a rigorous historical model, semantic evolution behaves as a Markovian state-transition process, in which the conceptual state of a society at time <i>t</i> builds directly up on its preceding historical state at <i>t-1</i>.
 
 ### Flattening Dominates
 
