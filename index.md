@@ -10,7 +10,7 @@ Information flow is a major contributor to mass-based upheavals in the governanc
 is crucial for any system of governance. From time to time, the government comes up with an intervention to correct the educators and 
 support those in power. Therefore, it is essential to analyze the implications of specific policies from a neutral viewpoint.
 
-- [Algorithmic Anachronism and the Preservation of Historical Meaning](Topics/AI_Responsible_Historiography.html)
+- [Algorithmic Anachronism and the Preservation of Historical Meaning](Topics/AI_Responsible_Historiography.md)
 - [AI-Assisted Cheating: A Collective Challenge for Universities and Employers](Topics/Accenture_IIT_Placement.md)
 - [AI-Induced Task Disruption and Existential Uncertainty](Topics/AI_Induced_Disruption.md)
 - [AI-Aware Auditable Learning Model for Computing Education](Topics/AI_Auditable_Learning.md)
