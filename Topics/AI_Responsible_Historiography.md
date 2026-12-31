@@ -14,7 +14,7 @@ An inquiry into the evolution of language, specifically the interrelationship be
 
 Ancient texts and cuneiform tablets encode knowledge in <i>emic</i> meanings (concepts understood from within the culture of the time) rather than from <i>etic</i> categories applied by outside observers. For instance, Mesopotamian funerary offerings were an obligation of people toward their elderly dead relatives and should not be interpreted through modern theological categories.  
 
-The Vedic concepts of <i>rta</i> (cosmic order) and <i>yajña</i> (ritual offering) should not be interpreted strictly in religious terms, as they coexisted with philosophical skepticism concerning creation found in the <i>Nāsadīya Sūkta</i>. Likewise, the terms <i>Aram</i> (ethical order) and <i>Aṇaṅku</i> (sacred power), or <i>Kispu</i> (ancestral communion), as well as the themes of love and war in Sangam Tamil literature, resist categorization into modern secular, rational, or institutional religious identities. 
+The Vedic concepts of <i>Rta</i> (cosmic order) and <i>Yajña</i> (ritual offering) should not be interpreted strictly in religious terms, as they coexisted with philosophical skepticism concerning creation found in the <i>Nāsadīya Sūkta</i>. Likewise, the terms <i>Aram</i> (ethical order) and <i>Aṇaṅku</i> (sacred power), or <i>Kispu</i> (ancestral communion), as well as the themes of love and war in Sangam Tamil literature, resist categorization into modern secular, rational, or institutional religious identities. 
 
 Historical distortion happens, as contemporary classifications replace ancient meanings without any associated textual justification.
 
