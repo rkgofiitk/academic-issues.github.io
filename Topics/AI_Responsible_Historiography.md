@@ -12,9 +12,9 @@ An inquiry into the evolution of language, specifically the interrelationship be
 
 ### 2. Historical Anachronism
 
-Ancient texts and cuneiform tablets encode knowledge in emic meanings (concepts understood from within the culture of the time) rather than from etic categories applied by outside observers. For instance, Mesopotamian funerary offerings were an obligation of people toward their elderly dead relatives and should not be interpreted through modern theological categories.  
+Ancient texts and cuneiform tablets encode knowledge in <i>emic</i> meanings (concepts understood from within the culture of the time) rather than from <i>etic</i> categories applied by outside observers. For instance, Mesopotamian funerary offerings were an obligation of people toward their elderly dead relatives and should not be interpreted through modern theological categories.  
 
-The Vedic concepts of rta (cosmic order) and yajna (ritual offering) should not be interpreted strictly in religious terms, as they coexisted with philosophical skepticism concerning creation found in the Nāsadīya Sūkta. Likewise, the terms aram (ethical order) and ananku (sacred power), as well as the themes of love and war in Sangam Tamil literature, resist categorization into modern secular, rational, or institutional religious identities. 
+The Vedic concepts of <i>rta</i> (cosmic order) and <i>yajna</i> (ritual offering) should not be interpreted strictly in religious terms, as they coexisted with philosophical skepticism concerning creation found in the <i>Nāsadīya Sūkta</i>. Likewise, the terms <i>aram</i> (ethical order) and <i>ananku</i> (sacred power), as well as the themes of love and war in Sangam Tamil literature, resist categorization into modern secular, rational, or institutional religious identities. 
 
 Historical distortion happens, as contemporary classifications replace ancient meanings without any associated textual justification.
 
